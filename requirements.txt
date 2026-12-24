@@ -1,0 +1,2 @@
+psycopg[binary]==X.Y.Z
+requests==X.Y.Z

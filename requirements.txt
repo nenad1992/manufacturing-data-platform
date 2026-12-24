@@ -1,2 +1,2 @@
-psycopg[binary]==X.Y.Z
-requests==X.Y.Z
+psycopg[binary]==3.3.11
+requests==2.34.2

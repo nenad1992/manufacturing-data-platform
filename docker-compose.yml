@@ -1,0 +1,17 @@
+services:
+  pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: manufacturing-pipeline:dev
+    restart: "no"
+    depends_on:
+      postgres:
+        condition: service_started
+
+
+
+
+  postgres:
+    image: postgres:17
+    restart: unless-stopped
